@@ -53,5 +53,5 @@ Related portfolio locations:
 
 
 
-This public portfolio uses an anonymized description of the client and project. No client workbook, row-level records, personal information, case identifiers, confidential screenshots, or original Power BI file should be published. 
+This public portfolio uses an anonymized description of the client and project. No client workbook, row-level records, personal information, case identifiers, confidential screenshots, or original Power BI file. 
 This repository is a portfolio summary, not a complete reproduction package.  Where a file is not included because of confidentiality restrictions.
